@@ -1,4 +1,4 @@
-# The Team
+# EZPass24 Team
 ### Brayden Danielson: [bfd2@hawaii.edu](bfd2@hawaii.edu)
 
 ***
