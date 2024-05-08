@@ -41,7 +41,7 @@ When on your profile page, to edit a password click the "Edit" link on the corre
 You will then be directed to the edit page as shown above. Here you can change the name and/or the password. For your convenience, EZPass24 automatically logs when this password was edited.
 
 ## Disclaimers
-**Please remember your EZPass24 login credentials! As of right now, there is no way to recover your credentials if you forget them!**
+**Please remember your EZPass24 login credentials! As of right now, there is no way to recover your credentials if you forget them! The EZPass24 team is not responsible for recovering your passwords.**
 
 ## MIT License
 Copyright 2024 EZPASS24
